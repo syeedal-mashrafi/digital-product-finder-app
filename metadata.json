@@ -1,0 +1,6 @@
+{
+  "name": "Digital Product Finder",
+  "description": "Suggests and scores 5 personalized digital product ideas in a ranked comparison table based on your skills, interests, past work, weekly hours, and budget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
